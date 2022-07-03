@@ -76,7 +76,7 @@ En el snake empiezas con una serpiete de tamaño 4 representada por varias 'x' y
 (El mapa no sale completo porque se borra y se vuelve a escribir continuamente)
 
 Cada vez que la cabeza de la serpiente toque una fruta el tamaño de la serpiente crecerá en 1.
-![Captura de pantalla (67)](https://user-images.githubusercontent.com/101331309/177056928-a2fdcfb5-c458-42ba-b68e-a5ff849b8242.png)
+![Captura de pantalla (67)](https://user-images.githubusercontent.com/101331309/177057991-8bf1a82d-6fdd-45e8-a2ba-7ee8272b71cc.png)
 
 Si la cabeza de la serpiente toca algunos de los laterales del mapa el jugador perderá la partida.
 ![Captura de pantalla (63)](https://user-images.githubusercontent.com/101331309/177056984-6f7ff212-0ba1-42ca-99d1-87654a0ab72e.png)

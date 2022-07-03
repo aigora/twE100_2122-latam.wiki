@@ -43,9 +43,10 @@ Si es incorrecto:
 Y la ultima opción, salir, con un hasta pronto.
 ![image](https://user-images.githubusercontent.com/61050089/177033934-14db5088-10e9-4bdb-98ac-5d2acbec7402.png)
 
-Una vez superado este menú, comienza el juego como tal. La implementación del juego viene dada por una funcion tipo void denominada "juego", que a su vez contiene la llamada a las demás funciones para que el juego transcurra, después del inicio de sesión o registro 
+Una vez superado este menú, comienza el juego como tal. La implementación del juego viene dada por una funcion tipo void denominada "latam", que a su vez contiene la llamada a las demás funciones para que el juego transcurra, después del inicio de sesión o registro.
+![image](https://user-images.githubusercontent.com/61050089/177047202-f9b11c05-b32d-4d9f-abeb-6e41ffb53a8b.png)
+
  La introducción a la historia es lo primero que se imprime en pantalla da paso a la primera prueba que debe superar el jugador, una serie de operaciones matemáticas. En el caso de acertarlas superará la prueba, pero si introduce los resultados mal el juego se acaba. 
-(falta adjuntar foto de la función juego completa)
 
 Caso de responder correctamente:
 ![image](https://user-images.githubusercontent.com/61050089/177034091-5dfb8621-aa66-4cea-8e92-a412b5bf8ecf.png)
@@ -61,6 +62,14 @@ Evidentemente, si los errores llegan a 4 no se supera el escape room.
 ![image](https://user-images.githubusercontent.com/61050089/177038120-8bf3c9ea-fd8d-4aff-80f9-683a1812a1e0.png)
 ![image](https://user-images.githubusercontent.com/61050089/177038136-e2be7e3e-2b78-4149-8b15-cec62cd6600b.png)
 ![image](https://user-images.githubusercontent.com/61050089/177038140-a6876ecf-f195-40d2-a349-c59e10ad4607.png)
+
+
+
+
+Respecto a la programación del código, cuenta con 3 estructuras, la de jugadores para el inicio de sesión con los datos explicados antes y 2 para el snake.
+![image](https://user-images.githubusercontent.com/61050089/177047253-375bc4c6-6ea1-4a1c-83c3-cb1cf98638d8.png)
+Después encontramos los prototipos de las funciones utilizadas. 
+![image](https://user-images.githubusercontent.com/61050089/177047286-029a2038-3103-4630-8bb9-e8770a6a1a3b.png)
 
 
 

@@ -52,6 +52,12 @@ Lo siguiente que se imprime por pantalla es la explicación de la segunda prueba
 ![image](https://user-images.githubusercontent.com/61050089/177035132-b991e0fb-59bb-4395-a3f3-86e1cabdb165.png)
 Tiene 2 contadores, letras acertadas y oportunidades restantes, que son 4. Si la letra es correcta se imprimirá en el hueco que le corresponda, y si no, las oportunidades disminuirán. Las oportunidades no se modifican si la letra que se introduce es la correcta. 
 Evidentemente, si los errores llegan a 4 no se supera el escape room.
+![image](https://user-images.githubusercontent.com/61050089/177038120-8bf3c9ea-fd8d-4aff-80f9-683a1812a1e0.png)
+![image](https://user-images.githubusercontent.com/61050089/177038136-e2be7e3e-2b78-4149-8b15-cec62cd6600b.png)
+![image](https://user-images.githubusercontent.com/61050089/177038140-a6876ecf-f195-40d2-a349-c59e10ad4607.png)
+
+
+
 
 
 

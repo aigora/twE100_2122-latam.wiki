@@ -1,6 +1,7 @@
 Welcome to the twE100_2122-latam wiki! 
 El logo de nuestro escape room es el siguiente:
-[LOGO.pdf](https://github.com/aigora/twE100_2122-latam/files/9034727/LOGO.pdf)
+
+![LOGO](https://user-images.githubusercontent.com/61050089/177039579-490503c7-32f0-4a73-bce2-183c47cd97e7.png)
 
 
 Este escape room se basa en un detective que aparece en Colombia y tiene que superar distintas pruebas para escapar.

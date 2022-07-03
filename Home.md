@@ -72,7 +72,7 @@ Después encontramos los prototipos de las funciones utilizadas.
 ![image](https://user-images.githubusercontent.com/61050089/177047286-029a2038-3103-4630-8bb9-e8770a6a1a3b.png)
 
 En el snake empiezas con una serpiete de tamaño 4 representada por varias 'x' y una cara. El objetivo es ir comiéndose las frutas (picas) para ir aumentando de tamaño. Para controlar la serpiente se utilizaran las teclas 'w''a''s'd'. 
-![Captura de pantalla (66)](https://user-images.githubusercontent.com/101331309/177056881-ec4e2801-16bb-48e1-a226-691de2706918.png)
+![Captura de pantalla (63)](https://user-images.githubusercontent.com/101331309/177057906-e5cd0c8b-22b3-4144-b9ec-424667427ea5.png)
 (El mapa no sale completo porque se borra y se vuelve a escribir continuamente)
 
 Cada vez que la cabeza de la serpiente toque una fruta el tamaño de la serpiente crecerá en 1.

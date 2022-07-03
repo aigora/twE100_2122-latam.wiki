@@ -71,8 +71,9 @@ Respecto a la programación del código, cuenta con 3 estructuras, la de jugador
 Después encontramos los prototipos de las funciones utilizadas. 
 ![image](https://user-images.githubusercontent.com/61050089/177047286-029a2038-3103-4630-8bb9-e8770a6a1a3b.png)
 
-En el snake empiezas con una serpiete de tamaño 4 representada por varias 'x' y una cara. El objetivo es ir comiéndose las frutas (picas) para ir aumentando de tamaño. Para controlar la serpiente se utilizaran las teclas 'w''a''s'd'. 
+En el snake empiezas con una serpiete de tamaño 4 representada por varias 'x' y una cara. El objetivo es ir comiéndose las frutas (picas) para ir aumentando de tamaño. Para controlar la serpiente se utilizaran las teclas 'w''a''s''d'. 
 ![Captura de pantalla (66)](https://user-images.githubusercontent.com/101331309/177058036-c45fac0b-c930-4508-aca6-839c5228bdea.png)
+
 (El mapa no sale completo porque se borra y se vuelve a escribir continuamente)
 
 Cada vez que la cabeza de la serpiente toque una fruta el tamaño de la serpiente crecerá en 1.
@@ -87,8 +88,29 @@ También se perderá la partida si la serpiente se muerde a si misma.
 El jugador ganará la partida al llegar a un determinado tamaño.
 ![Captura de pantalla (68)](https://user-images.githubusercontent.com/101331309/177057007-09b3174f-c025-45b4-8e6a-377f2ae7a37a.png)
 
+El código se basa en dos estructuras, la de la serpiente y la de la fruta. En la de la serpiente almacenaremos la posición de cada una de sus vertebras mediante un vector, tanto en x como en y. También la usaremos para saber hacia que dirección tiene que ir la serpiente con modx y mody; asi como para saber los caracteres que tiene que imprimir el programa.
+![Captura de pantalla (69)](https://user-images.githubusercontent.com/101331309/177058339-c210e631-ae84-4c79-93b0-c414e9c3b849.png)
 
+Se definirá posición inicial de la serpiente, su tamaño y dirección usando la función inicio(), así como la de la manzana.
+![Captura de pantalla (71)](https://user-images.githubusercontent.com/101331309/177058559-ba901839-9821-43b2-8ddd-dbd920ae6877.png)
 
+El mapa del programa estará definido por una matriz llamada "mapa[v][h]". El mapa se inicializará con la función inputmapa() usando dos for para recorrer la matriz.
+![Captura de pantalla (70)](https://user-images.githubusercontent.com/101331309/177058454-2970b329-6d34-4b87-9b37-387d1383010c.png)
+
+La apariencia de la serpiente se definirá usando la función inputdato() dando de los caracteres necesarios y la posición de todas las vertebras de la serpiente a partir de la cabeza.
+![Captura de pantalla (72)](https://user-images.githubusercontent.com/101331309/177058993-6171ed83-1a24-48cb-ab5e-01a7e2ac717e.png)
+
+Después daremos paso a la función bucle cuya función es que el programa se ejecute hasta que el jugador pierda o gane. Para que el juego se mueva usamos system("cls") para borrar todo lo que hay en la pantalla y luego reescribimos el mapa mediante printmap().
+![Captura de pantalla (73)](https://user-images.githubusercontent.com/101331309/177059028-afb7db12-4543-4a8b-8b33-fd8f91e8c889.png)
+![Captura de pantalla (74)](https://user-images.githubusercontent.com/101331309/177059054-391081ab-6ab5-422b-950b-53749e0c9ac1.png)
+
+Mediante la función input() usando varios if leeremos si el jugador a pulsado una tecla, ha comido una fruta, se ha chocado con la pared o contra si mismo. A partir de esto modificaremos su dirección con modx y mody, su tamaño con el puntero *tam y sabremos si ha muerto con *muerte.
+![Captura de pantalla (75)](https://user-images.githubusercontent.com/101331309/177059091-e8ce7979-79b6-475c-a1e9-e8a37feaca5c.png)
+Esta parte es la que utilizamos para leer el teclado
+![Captura de pantalla (76)](https://user-images.githubusercontent.com/101331309/177059113-c561ba94-8ad6-4e06-b5bf-e25d04be6d68.png)
+
+Después en la función reescribir() reutilizaremos la función inputmap() para volver a crear el mapa y usaremos intputdato2() para darle los nuevos valores a los vectores que conforman la serpiente. La posición de las vertebras siempre será la misma posición de la vertebra que iba delante de ella un "turno" antes.
+![Captura de pantalla (77)](https://user-images.githubusercontent.com/101331309/177059136-ac51e7f5-712a-4a74-aeeb-4a9113231ac0.png)
 
 
 

@@ -82,7 +82,7 @@ Si la cabeza de la serpiente toca algunos de los laterales del mapa el jugador p
 ![Captura de pantalla (63)](https://user-images.githubusercontent.com/101331309/177056984-6f7ff212-0ba1-42ca-99d1-87654a0ab72e.png)
 
 También se perderá la partida si la serpiente se muerde a si misma.
-![Captura de pantalla (65)](https://user-images.githubusercontent.com/101331309/177056808-c5c84bea-e03d-47e5-8858-0e1ff8dd667a.png)
+![Captura de pantalla (65)](https://user-images.githubusercontent.com/101331309/177057950-4e8443e0-b303-4204-944e-83e9a65e7462.png)
 
 El jugador ganará la partida al llegar a un determinado tamaño.
 ![Captura de pantalla (68)](https://user-images.githubusercontent.com/101331309/177057007-09b3174f-c025-45b4-8e6a-377f2ae7a37a.png)

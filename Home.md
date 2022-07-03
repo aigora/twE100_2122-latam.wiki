@@ -79,13 +79,13 @@ Cada vez que la cabeza de la serpiente toque una fruta el tamaño de la serpient
 ![Captura de pantalla (67)](https://user-images.githubusercontent.com/101331309/177056928-a2fdcfb5-c458-42ba-b68e-a5ff849b8242.png)
 
 Si la cabeza de la serpiente toca algunos de los laterales del mapa el jugador perderá la partida.
-![Captura de pantalla (63)](https://user-images.githubusercontent.com/101331309/177056717-385670f3-d6ff-48ec-a754-98029cf88853.png)
+![Captura de pantalla (63)](https://user-images.githubusercontent.com/101331309/177056984-6f7ff212-0ba1-42ca-99d1-87654a0ab72e.png)
 
 También se perderá la partida si la serpiente se muerde a si misma.
 ![Captura de pantalla (65)](https://user-images.githubusercontent.com/101331309/177056808-c5c84bea-e03d-47e5-8858-0e1ff8dd667a.png)
 
 El jugador ganará la partida al llegar a un determinado tamaño.
-![Captura de pantalla (64)](https://user-images.githubusercontent.com/101331309/177056801-b488e284-1b91-4ff8-948b-1e47ab67c132.png)
+![Captura de pantalla (68)](https://user-images.githubusercontent.com/101331309/177057007-09b3174f-c025-45b4-8e6a-377f2ae7a37a.png)
 
 
 

@@ -71,6 +71,21 @@ Respecto a la programación del código, cuenta con 3 estructuras, la de jugador
 Después encontramos los prototipos de las funciones utilizadas. 
 ![image](https://user-images.githubusercontent.com/61050089/177047286-029a2038-3103-4630-8bb9-e8770a6a1a3b.png)
 
+En el snake empiezas con una serpiete de tamaño 4 representada por varias 'x' y una cara. El objetivo es ir comiéndose las frutas (picas) para ir aumentando de tamaño. Para controlar la serpiente se utilizaran las teclas 'w''a''s'd'. 
+![Captura de pantalla (61)](https://user-images.githubusercontent.com/101331309/177056640-6fc177bf-1d9f-4a41-b827-1ff29e7e1731.png)
+
+Cada vez que la cabeza de la serpiente toque una fruta el tamaño de la serpiente crecerá en 1.
+![Captura de pantalla (62)](https://user-images.githubusercontent.com/101331309/177056686-9f215af7-b380-4713-ae6d-7238dfdf17d8.png)
+
+Si la cabeza de la serpiente toca algunos de los laterales del mapa el jugador perderá la partida.
+![Captura de pantalla (63)](https://user-images.githubusercontent.com/101331309/177056717-385670f3-d6ff-48ec-a754-98029cf88853.png)
+
+También se perderá la partida si la serpiente se muerde a si misma.
+![Captura de pantalla (65)](https://user-images.githubusercontent.com/101331309/177056808-c5c84bea-e03d-47e5-8858-0e1ff8dd667a.png)
+
+El jugador ganará la partida al llegar a un determinado tamaño.
+![Captura de pantalla (64)](https://user-images.githubusercontent.com/101331309/177056801-b488e284-1b91-4ff8-948b-1e47ab67c132.png)
+
 
 
 
